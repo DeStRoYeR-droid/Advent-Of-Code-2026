@@ -5,11 +5,14 @@ My solutions to [Advent of Code](https://adventofcode.com/), the yearly set of p
 Using advent of code to actually learn rust alongside improving my python abilities as well.
 
 <span>
+<center>
 
-![Language](https://img.shields.io/badge/language-Python-blue)
-![Stars](https://img.shields.io/badge/stars-0%2F24-yellow)
+![Language](https://img.shields.io/badge/language-Python-yellow)
+![Language](https://img.shields.io/badge/language-Rust-orange)
+![Stars](https://img.shields.io/badge/stars-0%2F24-gold)
 ![Last Commit](https://img.shields.io/github/last-commit/DeStRoYeR-droid/advent-of-code-2026)
 
+</center>
 </span>
 
 ---

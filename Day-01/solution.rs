@@ -2,7 +2,9 @@ use std::collections::HashMap;
 use std::fs;
 
 fn main() {
-    let input = fs::read_to_string("./input.txt").expect("could not read input.txt");
+    let input = fs::read_to_string("./input.txt").expect("Could not read input.txt");
+    // Rust learning 101 - Whenever we call a function, if it can throw an error 
+    // then we have to handle the erroneous condition as well.
 
     let mut diction: HashMap<i64, i64> = HashMap::new();
     for line in input.lines() {
