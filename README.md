@@ -78,7 +78,7 @@ rustc -O solution.rs -o solution && ./solution
 
 | Day | Puzzle | Part 1 | Part 2 | Python Solution | Rust Solution | Key Idea |
 |:---:|:-------|:------:|:------:|:--------:|:---------|:------:|
-| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | ✅ [Python](Day-01/solution.py) | ✅ [Rust](Day-01/solution.rs) |  |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ✅ | ✅ | ✅ [Solution file - Python - Day 1](Day-01/solution.py) | ✅ [Solution file - Rust - Day 1](Day-01/solution.rs) | Hashmap + Heap |
 
 
 **Legend:** ⭐ solved · 🔄 in progress · ❌ not attempted
