@@ -79,9 +79,15 @@ rustc -O solution.rs -o solution && ./solution
 | Day | Puzzle | Part 1 | Part 2 | Python Solution | Rust Solution | Key Idea |
 |:---:|:-------|:------:|:------:|:--------:|:---------|:------:|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ✅ | ✅ | ✅ [Solution file - Python - Day 1](Day-01/solution.py) | ✅ [Solution file - Rust - Day 1](Day-01/solution.rs) | Hashmap + Heap |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | | | | | |
+| 03 | | | | | | |
+| 04 | | | | | | |
+| 05 | | | | | | |
+| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ✅ | ✅| [Solution file - Python - Day 6](Day-06/solution.py)| | BFS from the points |
 
 
-**Legend:** ⭐ solved · 🔄 in progress · ❌ not attempted
+
+**Legend:** ✅ solved · 🔄 in progress · ❌ not attempted
 
 
 ---
