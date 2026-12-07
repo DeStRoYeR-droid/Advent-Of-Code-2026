@@ -83,7 +83,8 @@ rustc -O solution.rs -o solution && ./solution
 | 03 | | | | | | |
 | 04 | | | | | | |
 | 05 | | | | | | |
-| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ✅ | ✅| [Solution file - Python - Day 6](Day-06/solution.py)| | BFS from the points |
+| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ✅ | ✅| [Solution file - Python - Day 6](Day-06/solution.py)| ❌| BFS from the points |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ✅ | ✅| [Solution file - Python - Day 6](Day-07/solution.py)|❌ | Solution to linear equations|
 
 
 
