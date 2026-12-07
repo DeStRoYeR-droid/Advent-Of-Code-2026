@@ -79,12 +79,12 @@ rustc -O solution.rs -o solution && ./solution
 | Day | Puzzle | Part 1 | Part 2 | Python Solution | Rust Solution | Key Idea |
 |:---:|:-------|:------:|:------:|:--------:|:---------|:------:|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ✅ | ✅ | ✅ [Solution file - Python - Day 1](Day-01/solution.py) | ✅ [Solution file - Rust - Day 1](Day-01/solution.rs) | Hashmap + Heap |
-| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | | | | | |
-| 03 | | | | | | |
-| 04 | | | | | | |
-| 05 | | | | | | |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | | | | |Adjacency graph for distance|
+| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3)| | | | | Finding corresponding points for a given pair of points|
+| 04 | [Perilious Pier](https://adventofcode.com/2026/day/4)| | | | |Shortest subsequence length that satisfies the pattern|
+| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5)| | | | | Memoisation DP |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ✅ | ✅| [Solution file - Python - Day 6](Day-06/solution.py)| ❌| BFS from the points |
-| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ✅ | ✅| [Solution file - Python - Day 6](Day-07/solution.py)|❌ | Solution to linear equations|
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ✅ | ✅| [Solution file - Python - Day 7](Day-07/solution.py)|❌ | Solution to linear equations|
 
 
 
